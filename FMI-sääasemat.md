@@ -1,4 +1,4 @@
-Name|Region|fmiSid
+Nimi|Alue|fmiSid
 ----|------|------
 Porvoo Kilpilahti satama|Porvoo|100683
 Jomala Maarianhamina lentoasema|Jomala|100907
