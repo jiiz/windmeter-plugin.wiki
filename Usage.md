@@ -41,3 +41,4 @@ $(document).ready(function(){
 	});
 });
 ```
+List of available FMI station IDs can be found [here](../FMI-stations).
