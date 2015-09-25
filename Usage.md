@@ -10,7 +10,7 @@ Add the following script tag to the page on which you want to use the plugin:
 <script src="http://laivuri.net/windmeter/plugin/windmeter-plugin.js" type="text/javascript"></script>
 ```
 
-Next create an HTML element to your page and give it an id. For example:
+Next, create an HTML element to your page and give it an id. For example:
 ```html
 <div id="windmeter-plugin" class=""></div>
 ```
@@ -20,10 +20,10 @@ You can style the plugin by adding certain classes to the element
 <div id="windmeter-plugin" class="windmeter-plugin-noborder"></div>
 
 <!-- set predetermined plugin size (xs, sm, md, lg or xl) -->
-<div id="windmeter-plugin" class="windmeter-plugin-size-xs"></div>
+<div id="windmeter-plugin" class="windmeter-plugin-size-md"></div>
 ```
 
-Then to use it, add the following javascript between ```<script></script>``` tags onto your page. Script assumes you are using [jquery](https://jquery.com/).
+To get it running, add the following javascript between ```<script></script>``` tags onto your page. Script assumes you are using [jquery](https://jquery.com/).
 ```javascript
 $(document).ready(function(){
 	var plugin = windmeter.plugin.createFMIStation({
