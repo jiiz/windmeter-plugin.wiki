@@ -33,9 +33,9 @@ $(document).ready(function(){
 		options: {
 			// enable/disable extra data (forecast & history) dropdown and controls
 			enableExtraData: true,
-			// enable station forecast 
+			// enable/disable station forecast 
 			enableForecast: true,
-			// enable measurement history
+			// enable/disable measurement history
 			enableHistory: true								
 		}
 	});
