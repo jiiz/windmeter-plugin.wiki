@@ -36,7 +36,7 @@ $(document).ready(function(){
             lng: "<insert location coordinates longitude here>"
         },           
         options: {
-            // enable/disable extra data (forecast & history) dropdown and controls
+            // enable/disable (forecast & history) dropdown and controls
             enableExtraData: true,
             // enable/disable station forecast 
             enableForecast: true,
