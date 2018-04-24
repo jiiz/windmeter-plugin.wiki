@@ -1,9 +1,9 @@
-#Windmeter plugin usage
+# Windmeter plugin usage
 
-###FMI API key
+### FMI API key
 Windmeter plugin requires an FMI API key in order to retrieve weather station measurements from the FMI open data API. You can get a key by registering on [FMI website](https://ilmatieteenlaitos.fi/rekisteroityminen-avoimen-datan-kayttajaksi).
 
-###Embedding it to your webpage
+### Embedding it to your webpage
 Add the following script tag to the page on which you want to use the plugin:
 
 ```html
